@@ -1,1 +1,1 @@
-Welcome to the Cicm_Wrapper wiki!
+Welcome to the CicmWrapper wiki!
